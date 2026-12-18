@@ -1,0 +1,22 @@
+# Gizli bilgiler ve bulut kimlik anahtarları
+.env
+*.json
+
+# Ham ve ara veri dosyaları
+*.csv
+*.parquet
+
+# Python ve sanal ortam dosyaları
+__pycache__/
+*.py[cod]
+veri_bilimi_env/
+.venv/
+venv/
+
+# Jupyter ve geçici klasörler
+.ipynb_checkpoints/
+
+# VS Code ve işletim sistemi dosyaları
+.vscode/
+.DS_Store
+Thumbs.db
