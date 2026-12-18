@@ -1,0 +1,6 @@
+pandas
+mysql-connector-python
+python-dotenv
+pyarrow
+google-cloud-storage
+google-cloud-bigquery
